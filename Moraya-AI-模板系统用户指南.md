@@ -11,7 +11,7 @@ Moraya 在 **v0.8.0** 版本中，将 AI 交互系统全面升级为**配置驱�
 
 > **向后兼容**：原有 `/write`、` /continue`、` /summarize` 等斜杠命令继续可用，老用户无学习成本。
 
-<img width="2400" height="1656" alt="image" src="https://github.com/user-attachments/assets/3e2fdf12-54a7-49a7-9dfd-7c18621cf896" />
+<img alt="image" src="https://github.com/user-attachments/assets/3e2fdf12-54a7-49a7-9dfd-7c18621cf896" />
 
 ## 如何使用 AI 模板
 
@@ -55,7 +55,7 @@ Moraya 在 **v0.8.0** 版本中，将 AI 交互系统全面升级为**配置驱�
 - 扩展内容（auto）
 - 语法修正（auto）
 
-<img width="2400" height="1656" alt="image" src="https://github.com/user-attachments/assets/372c6352-ba98-4044-9e1e-2bf85342f10d" />
+<img alt="image" src="https://github.com/user-attachments/assets/372c6352-ba98-4044-9e1e-2bf85342f10d" />
 
 ### 2. 翻译（5 个）
 
@@ -131,7 +131,7 @@ Moraya 在 **v0.8.0** 版本中，将 AI 交互系统全面升级为**配置驱�
 - 古诗接龙
 - 唐诗宋词游戏
 
-<img width="2400" height="1656" alt="image" src="https://github.com/user-attachments/assets/c7766ca3-059a-4c4f-b97b-0beb9ab27380" />
+<img alt="image" src="https://github.com/user-attachments/assets/c7766ca3-059a-4c4f-b97b-0beb9ab27380" />
 
 
 **英文游戏**：对应英文版本（如 Word Chain、Story Chain、Riddles 等）。
