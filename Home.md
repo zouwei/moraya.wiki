@@ -2,7 +2,7 @@
 
 **欢迎来到 Moraya 官方知识库！**
 
-Moraya 是一款**轻量级开源 AI Markdown 编辑器**（Rust + Tauri，仅 5MB），专为追求极致效率的内容创作者设计。  
+Moraya 是一款**轻量级开源 AI Markdown 编辑器**（Rust + Tauri，仅 10MB），专为追求极致效率的内容创作者设计。  
 它深度集成 **MCP（Model Context Protocol）**，让本地编辑器瞬间变成强大 AI Agent，支持：
 
 - 规则驱动写作（`MORAYA.md` 知识库文件）
