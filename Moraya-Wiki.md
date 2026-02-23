@@ -1,4 +1,3 @@
-# Moraya Wiki
 
 **欢迎来到 Moraya 官方知识库！**
 
