@@ -75,27 +75,11 @@
 
 ---
 
-## 📋 推荐规则文件模板（直接复制使用）
+## 📋 利用规则文件生成图片效果图（一致性展示）
 
-```markdown
-# MORAYA 全局规则 v1.0
+<img alt="image" src="https://github.com/user-attachments/assets/19b3ae02-09a4-4dcc-9137-dc8b0bdb6e91" />
 
-## 1. 全局指令
-- 所有输出必须遵循「有人味」原则...
-- 图片生成时强制执行 Body Lock...
+<img wid alt="image" src="https://github.com/user-attachments/assets/e81713df-daf0-4fd4-ad9e-d2418331b5a7" />
 
-## 2. 当前项目规则
-### 公众号定位
-...
+<img alt="image" src="https://github.com/user-attachments/assets/4272cce8-9b5c-4e20-b6f8-47eb8f40856f" />
 
-### 核心角色
-**姓名**：苏念
-**Body Lock**：
-| 参数 | 数值 |
-|------|------|
-| ... | ... |
-
-## 3. 输出前检查清单
-- [ ] 是否有人味
-- [ ] 角色一致性 100%
-- [ ] ...
