@@ -77,9 +77,9 @@
 
 ## 📋 利用规则文件生成图片效果图（一致性展示）
 
-<img alt="image" src="https://github.com/user-attachments/assets/19b3ae02-09a4-4dcc-9137-dc8b0bdb6e91" />
+<img alt="image" src="https://github.com/user-attachments/assets/20a5f536-6b43-4551-afb4-22b944318570" />
 
-<img wid alt="image" src="https://github.com/user-attachments/assets/e81713df-daf0-4fd4-ad9e-d2418331b5a7" />
+<img alt="image" src="https://github.com/user-attachments/assets/e81713df-daf0-4fd4-ad9e-d2418331b5a7" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/4272cce8-9b5c-4e20-b6f8-47eb8f40856f" />
 
