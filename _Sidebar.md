@@ -1,0 +1,23 @@
+**Moraya Wiki**
+
+[[Home|首页]]
+
+**入门**
+- [[安装与启动]]
+- [[首次配置指南]]
+
+**用户指南**
+- [[AI 写作]]
+- [[图片生成]]
+- [[MCP 集成]]
+
+**使用案例**
+- [[Moraya MCP 使用案例：微信公众号全托管]]
+
+**进阶**
+- [[自定义 MCP]]
+- [[规则最佳实践]]
+
+**支持**
+- [[FAQ]]
+- [GitHub Issues](https://github.com/zouwei/moraya/issues)
