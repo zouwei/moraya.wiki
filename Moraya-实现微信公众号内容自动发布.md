@@ -2,7 +2,7 @@
 微信公众号MCP服务有很多，这里以文颜 MCP为例
 文颜 MCP Server 可以让 AI 自动将 Markdown 文章排版后发布至微信公众号
 
-项目地址：https://github.com/caol64/wenyan-mcp
+文颜MCP项目地址：https://github.com/caol64/wenyan-mcp
 
 <img alt="image" src="https://github.com/user-attachments/assets/2ec57369-77d3-4343-b00b-627e151613a6" />
 
