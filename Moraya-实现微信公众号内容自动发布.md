@@ -1,8 +1,12 @@
 
-微信公众号MCP服务有很多，这里以文颜 MCP为例
+微信公众号MCP服务有很多，这里以文颜 MCP为例（可以任意选择其他微信公众号的MCP服务）
 文颜 MCP Server 可以让 AI 自动将 Markdown 文章排版后发布至微信公众号
 
 文颜MCP项目地址：https://github.com/caol64/wenyan-mcp
+
+专业级别的AI内容需要实现
+1、有人味，不能一眼AI内容的破绽。
+2、一致性的保证，例如人物特征，在同一组镜头中场景的一致性
 
 <img alt="image" src="https://github.com/user-attachments/assets/2ec57369-77d3-4343-b00b-627e151613a6" />
 
