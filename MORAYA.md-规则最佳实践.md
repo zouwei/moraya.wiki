@@ -1,4 +1,5 @@
 
+![完整规则文件主界面](https://github.com/user-attachments/assets/54e41814-102b-49bd-bc61-8b69e14c03f2)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/2bdd16b4-212e-4504-b34b-dfaf113868df" />
 
