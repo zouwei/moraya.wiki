@@ -38,6 +38,7 @@ Moraya 是一款**轻量级开源 AI Markdown 编辑器**（Rust + Tauri，仅 1
 - [[多 Agent 协作配置]]
 - [[性能优化与本地部署]]
 - [[MORAYA.md 规则最佳实践]]
+- [[Moraya插件开发指南]]
 
 ### ❓ 常见问题与支持
 - [[FAQ 常见问题]]
